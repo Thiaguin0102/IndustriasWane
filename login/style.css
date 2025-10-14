@@ -1,0 +1,42 @@
+body{
+    background-color: black;
+}
+
+main{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    img{
+        width: 360px;
+        height: 150px;
+    }
+    input{
+        width: 380px;
+        height: 45px;
+        font-size: 17px;
+        margin-top: 18px;
+        padding: 10px;
+        border-radius: 10px;
+        font-family: "Roboto", sans-serif;
+    }
+    button{
+        width: 380px;
+        height: 45px;
+        font-size: 20px;
+        margin-top: 15px;
+        border-radius: 10px;
+        background-color: #7F8086;
+        font-family: "Roboto", sans-serif;
+        &:hover{
+            background-color: #b8b9be;
+        }
+    }
+    p{
+        color: red;
+        font-size: 20px;
+        margin-top: 10px;
+        font-family: "Roboto", sans-serif;
+    }
+}

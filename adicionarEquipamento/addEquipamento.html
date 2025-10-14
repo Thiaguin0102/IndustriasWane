@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./addEquipamento.css">
+    <title>Adicionar Equipamentos</title>
+</head>
+<body>
+    <main>
+        <h1>Adicionar Equipamento</h1>
+        <form id="formAdicionar">
+            <div class="inputs">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" placeholder="Digite o nome do equipamento">
+            </div>
+            <div class="inputs">
+                <label for="numSerie">Número de Serie</label>
+                <input type="text" id="numSerie" placeholder="Digite o numSerie do equipamento">
+            </div>
+            <div class="inputs">
+                <label for="status">Status</label>
+                <input type="text" id="status" placeholder="Ex.: ativo, manutenção, inativo">
+            </div>
+            <div class="inputs">
+                <label for="urlFoto">URL da Foto</label>
+                <input type="text" id="urlFoto" placeholder="Digite a URL da foto do equipamento">
+            </div>
+            <div class="inputs">
+                <label for="qntd">Quantidade</label>
+                <input type="number" id="qntd" placeholder="Digite a quantidade de equipamento(s)">
+            </div>
+            <button type="submit">Salvar</button>
+        </form>
+    </main>
+    <script src="./addEquipamento.js"></script>
+</body>
+</html>
