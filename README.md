@@ -54,7 +54,7 @@ Execute o servidor Flask
 
 bash
 Copiar código
-python app.py
+python main.py
 ou
 
 bash
