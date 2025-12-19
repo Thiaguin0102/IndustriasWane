@@ -1,10 +1,10 @@
-# 🏭 Indústrias Wayne
+# Indústrias Wayne
 
 Projeto desenvolvido com o objetivo de criar uma **API em Flask (Python)** e um **front-end em HTML, CSS e JavaScript**, simulando um sistema das Indústrias Wayne.
 
 ---
 
-## ⚙️ Tecnologias utilizadas
+## Tecnologias utilizadas
 - Python 3
 - Flask
 - HTML
@@ -13,7 +13,7 @@ Projeto desenvolvido com o objetivo de criar uma **API em Flask (Python)** e um 
 
 ---
 
-## 🧰 Pré-requisitos
+## Pré-requisitos
 Antes de começar, verifique se você tem instalado:
 - [Git](https://git-scm.com)
 - [Python 3](https://www.python.org/)
@@ -21,7 +21,7 @@ Antes de começar, verifique se você tem instalado:
 
 ---
 
-## 🚀 Como rodar o projeto
+## Como rodar o projeto
 
 ### 
 🔹 1. Clonar o repositório
